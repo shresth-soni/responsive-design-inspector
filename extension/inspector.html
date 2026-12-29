@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Responsive Design Inspector</title>
+    <link rel="stylesheet" href="ui.css" />
+    <script type="module" src="ui.mjs"></script>
+  </head>
+  <body>
+    <header>
+      <img src="icons/48.png" alt="" width="32" height="32" />
+      <h1>Responsive Design Inspector</h1>
+      <button
+        id="info"
+        class="icon"
+        aria-label="How to inspect"
+        title="How to inspect"
+        data-icon="circle-help"
+      ></button>
+    </header>
+    <main>
+      <section class="instrument">
+        <div class="line">
+          <span class="caption">Viewport</span><span id="live">Connecting</span>
+        </div>
+        <div class="line">
+          <div id="dimensions">— <span>×</span> —</div>
+          <button id="scan" data-icon="refresh-cw">Rescan</button>
+        </div>
+        <div class="ruler" aria-hidden="true"><i id="pointer"></i></div>
+        <div class="ticks">
+          <span>0</span><span>320</span><span>640</span><span>960</span><span>1280</span>
+        </div>
+      </section>
+      <p id="hint">Resize your page or use Chrome Device Mode.</p>
+      <nav>
+        <button id="find" data-icon="scan-line" aria-pressed="true">
+          Findings <b id="count">0</b>
+        </button>
+        <button id="stored" data-icon="bookmark" aria-pressed="false">
+          Saved <b id="total">0</b>
+        </button>
+      </nav>
+      <div id="status" role="status" hidden></div>
+      <div id="list"></div>
+      <div id="history" hidden>
+        <h3>Checked sizes</h3>
+        <div id="sizes"></div>
+      </div>
+    </main>
+    <footer>
+      <span data-icon="shield-check">On this device</span
+      ><a
+        data-icon="coffee"
+        href="https://buymeacoffee.com/shresth.soni"
+        target="_blank"
+        rel="noopener noreferrer"
+        >Buy me a coffee</a
+      >
+    </footer>
+    <dialog id="dialog">
+      <div class="line">
+        <h2 id="title"></h2>
+        <button id="close" class="icon" aria-label="Close" data-icon="x"></button>
+      </div>
+      <div id="content"></div>
+      <p id="feedback" role="status" hidden></p>
+    </dialog>
+  </body>
+</html>

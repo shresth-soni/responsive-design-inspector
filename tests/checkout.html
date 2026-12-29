@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Layout test · Checkout</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5f2;color:#28362e;font-family:'Segoe UI',sans-serif}main{padding:24px;max-width:620px;margin:auto}
+header,.row,article{display:flex;justify-content:space-between;align-items:center}
+header{font: bold 22px Georgia;letter-spacing:-.8px}small{font:13px 'Segoe UI';letter-spacing:0;color:#626b64}
+h1{font:normal 35px Georgia;letter-spacing:-1px;margin:34px 0 20px}article{gap:15px;border-top:1px solid #d9dcd5;border-bottom:1px solid #d9dcd5;padding:20px 0}
+article div{flex:1}strong,small{display:block}strong{font-size:15px}article small{margin-top:6px}
+.row{margin:19px 0;font-size:15px}section{margin:24px 0 10px;font-size:14px;border:1px solid #d4d9d1;background:white;border-radius:10px;padding:14px}
+label{display:block;line-height:20px}button{border:0;background:#164a38;min-height:50px;color:white;border-radius:8px;font:600 15px 'Segoe UI';width:100%}
+aside{position:relative}.banner{display:none}footer{text-align:center;margin-top:16px}svg{border-radius:10px;background:#ebe7de}
+@media(min-width:410px) and (max-width:460px){
+ body:not(.fixed) #total{width:calc(100vw - 6px)}
+ body:not(.fixed) label{height:27px;overflow:hidden}
+ body:not(.fixed) .banner{display:block;position:absolute;right:0;top:6px;padding:11px;width:80%;color:#603a0a;font-size:13px;text-align:center;background:#ffe8bf;border:1px solid #efc178;border-radius:6px}
+}
+</style>
+<main>
+<header>Folio Studio <small>Order review</small></header>
+<h1>Your order</h1>
+<article><svg width="86" height="90" viewBox="0 0 86 90" aria-hidden="true"><ellipse cx="45" cy="74" rx="28" ry="5" fill="#d2cabc"/><g transform="rotate(-14 44 44)"><rect x="22" y="18" width="43" height="58" rx="4" fill="#bd9f7c"/><rect x="23" y="16" width="43" height="58" rx="3" fill="#fff8e7"/><rect x="21" y="13" width="44" height="58" rx="3" fill="#517563"/><path d="M27 13V71M56 13V71" stroke="#2a4937" stroke-width="2"/><circle cx="42" cy="37" r="8" fill="#ecbb70"/></g></svg><div><strong>Field journal</strong><small>Moss green · A5</small></div><strong>$36.00</strong></article>
+<div class="row">Shipping <span>Free</span></div>
+<div class="row" id="total"><strong>Total</strong><strong>$36.00</strong></div>
+<section><label><strong>Standard delivery</strong>Arrives in three to five working days</label></section>
+<aside><button><span>Place order</span></button><div class="banner">Free shipping applied</div></aside>
+<footer><small>Demo checkout · No payments</small></footer></main></html>
