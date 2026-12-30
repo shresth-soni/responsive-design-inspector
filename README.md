@@ -1,5 +1,7 @@
 # Responsive Design Inspector
 
+[![Install from the Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Install_in_Chrome-116B54?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/gcnjjphpcphcdcdhcpmkkibclhedknnm?utm_source=github&utm_medium=readme&utm_campaign=inspector_launch)
+
 Find a layout bug, show a teammate how to reproduce it and check the same size after a fix. A small, open source Manifest V3 extension for Chrome.
 
 [Download the ZIP](https://github.com/shresth-soni/responsive-design-inspector/releases/latest) · [Privacy](PRIVACY.md) · [Report a problem](https://github.com/shresth-soni/responsive-design-inspector/issues) · [Buy me a coffee](https://buymeacoffee.com/shresth.soni)
@@ -7,6 +9,10 @@ Find a layout bug, show a teammate how to reproduce it and check the same size a
 ![Testing an order summary at 430 pixels](assets/inspect.png)
 
 ## Install
+
+[Open the Chrome Web Store listing](https://chromewebstore.google.com/detail/gcnjjphpcphcdcdhcpmkkibclhedknnm?utm_source=github&utm_medium=readme&utm_campaign=inspector_launch) in desktop Chrome and select **Add to Chrome**.
+
+### Manual installation
 
 Download the release ZIP, extract it into a permanent folder and open `chrome://extensions`. Enable Developer mode, select **Load unpacked** and choose the extracted directory containing manifest.json. From a source checkout choose the **extension** directory. Unpacked installations need manual updates.
 
