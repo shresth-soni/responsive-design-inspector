@@ -26,6 +26,8 @@ Download the release ZIP, extract it into a permanent folder and open `chrome://
 
 ## Reproducible demo
 
+[Walk through the 18-pixel overflow](debug-mobile-overflow.md) with a minimal CSS example, a measurement and a regression check.
+
 From the repo root, run `python -m http.server 8000 --bind 127.0.0.1 --directory tests` and open [the sample checkout](http://127.0.0.1:8000/checkout.html). The example deliberately breaks from 410 to 460 CSS pixels. At 430 × 740, look for an overflowing total, a clipped delivery label and a covered button. At 390 and 768 they should fit. To test a fix at the original size, add the class `fixed` to the body using DevTools.
 
 ![Copy a report and review a screenshot](assets/share.png)
